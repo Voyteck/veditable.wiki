@@ -11,4 +11,7 @@ Welcome to the VEditable wiki!
   * [Configuration Option: AJAX URL](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-URL)
   * [Configuration Option: AJAX Method](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-Method)
   * [Configuration Option: $.ajax configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-.ajax()-configuration)
+  * [Configuration Option: fields configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
+  * [Configuration Option: View Panel encapsulation tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
+  * [Configuration Option: View Panel class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
 
