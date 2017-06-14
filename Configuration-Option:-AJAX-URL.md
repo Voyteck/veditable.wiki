@@ -1,8 +1,8 @@
-_HTML Tag:_ **veditable-ajax-url**
-_Field config setting:_ **AjaxUrl**
-_Fieldtype config setting:_ **[fieldtype]AjaxUrl**
-_General config level:_ **AjaxUrl**
-_Default value:_ _**none**_
+* _HTML Tag:_ **veditable-ajax-url**
+* _Field config setting:_ **AjaxUrl**
+* _Fieldtype config setting:_ **[fieldtype]AjaxUrl**
+* _General config level:_ **AjaxUrl**
+* _Default value:_ _**none**_
 
 Sets the URL to which field changes will be sent once field is modified and OK button is clicked. This setting is mandatory unless AJAX options are not set correctly (especially the ajax.url option - see below). If both AJAX settings and this option is set - this option overwites AJAX settings.
 
