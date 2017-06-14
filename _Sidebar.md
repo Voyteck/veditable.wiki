@@ -9,3 +9,6 @@
   * [AJAX URL](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-URL)
   * [AJAX Method](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-Method)
   * [$.ajax configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-.ajax()-configuration)
+  * [fields](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
+  * [View tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
+  * [View class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
