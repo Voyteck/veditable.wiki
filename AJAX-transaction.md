@@ -1,0 +1,3 @@
+Once OK button is clicked the AJAX transaction will be sent. Unless the callbacks or configuration options are set diferently, the transation is sent into **AjaxUrl** address using default [$.ajax()](http://api.jquery.com/jquery.ajax/) method configuration. The data that is sent contains:
+* FieldName - name of the field that has been changed - equivalent to field ID
+* FieldValue - value of the field after the change Default response that is being expected should contain data that will be further used on event updateViewControl described later
