@@ -1,0 +1,8 @@
+* [Main](https://github.com/Voyteck0/veditable/wiki/VEditable---JQuery-Inline-Editing-Plugin)
+* [HOWTO Short Version](https://github.com/Voyteck0/veditable/wiki/Short-version-how-to-use-it)
+* [AJAX Transaction](https://github.com/Voyteck0/veditable/wiki/AJAX-transaction)
+* Plugins (TODO)
+* [Options and Config](https://github.com/Voyteck0/veditable/wiki/Options-and-Configuration)
+  * [AJAX URL](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-URL)
+  * [AJAX Method](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-Method)
+  * [$.ajax configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-.ajax()-configuration)
