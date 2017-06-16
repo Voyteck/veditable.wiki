@@ -12,3 +12,8 @@
   * [fields](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
   * [View tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
   * [View class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
+* Events and functions
+  * performAjaxCall(event)
+  * updateViewControl(event)
+  * updateEditControl(event)
+  * getValue()
