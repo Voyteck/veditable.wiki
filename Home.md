@@ -3,10 +3,10 @@ Welcome to the VEditable wiki!
 * [General Information](https://github.com/Voyteck0/veditable/wiki/VEditable---JQuery-Inline-Editing-Plugin)
 * [Short Version How to Use It](https://github.com/Voyteck0/veditable/wiki/Short-version-how-to-use-it)
 * [AJAX Transaction](https://github.com/Voyteck0/veditable/wiki/AJAX-transaction)
-* Available Plugins (TODO)
-  * Text Plugin (TODO)
-  * Checkbox Plugin (TODO)
-  * Checkgroup Plugin (TODO)
+* Available Plugins
+  * Text Plugin
+  * Checkbox Plugin
+  * Checkgroup Plugin
 * [Options and Configuration - General Information](https://github.com/Voyteck0/veditable/wiki/Options-and-Configuration)
   * [Configuration Option: AJAX URL](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-URL)
   * [Configuration Option: AJAX Method](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-Method)
@@ -14,4 +14,9 @@ Welcome to the VEditable wiki!
   * [Configuration Option: fields configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
   * [Configuration Option: View Panel encapsulation tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
   * [Configuration Option: View Panel class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
+* Events and functions
+  * Event: performAjaxCall(event)
+  * Event: updateViewControl(event)
+  * Event: updateEditControl(event)
+  * Function: getValue()
 
