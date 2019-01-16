@@ -1,5 +1,5 @@
-* _HTML Tag:_ **veditable-ok-button-id**
-* _Field config setting:_ **okButtonId**
+* _HTML Tag:_ **veditable-ok-button-selector**
+* _Field config setting:_ **okButtonSelector**
 * _Fieldtype config setting: **Not Available**_
 * _General config level: **Not Available**_
 * _Default value: **none**_ 
