@@ -26,5 +26,6 @@ Welcome to the VEditable wiki!
   * Event: hideEditControl(event)
   * Event: showViewControl(event)
   * Event: hideViewControl(event)
+  * Event: initComplete(event)
   * Function: getValue()
 
