@@ -20,5 +20,9 @@ Welcome to the VEditable wiki!
   * Event: performAjaxCall(event)
   * Event: updateViewControl(event)
   * Event: updateEditControl(event)
+  * Event: showEditControl(event)
+  * Event: hideEditControl(event)
+  * Event: showViewControl(event)
+  * Event: hideViewControl(event)
   * Function: getValue()
 
