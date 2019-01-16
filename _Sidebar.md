@@ -13,6 +13,7 @@
   * [View tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
   * [View class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
   * [OK Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-OK-Button-Selector)
+  * [Cancel Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-Cancel-Button-Selector)
 * Events and functions
   * performAjaxCall(event)
   * updateViewControl(event)
