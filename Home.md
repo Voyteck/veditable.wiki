@@ -18,8 +18,8 @@ Welcome to the VEditable wiki!
   * [Configuration Option: Cancel Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-Cancel-Button-Selector)
 * Events and functions
   * Event: performAjaxCall(event)
-  * Event: updateViewControl(event)
-  * Event: updateEditControl(event)
+  * [Event: updateViewControl](event)(https://github.com/Voyteck/veditable/wiki/Event:-updateViewControl(event))
+  * [Event: updateEditControl(event)](https://github.com/Voyteck/veditable/wiki/Event:-updateEditControl(event))
   * Event: showEditControl(event)
   * Event: hideEditControl(event)
   * Event: showViewControl(event)
