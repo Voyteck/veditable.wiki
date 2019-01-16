@@ -18,4 +18,8 @@
   * [performAjaxCall](https://github.com/Voyteck/veditable/wiki/Event:-performAjaxCall(event))
   * [updateViewControl](https://github.com/Voyteck/veditable/wiki/Event:-updateViewControl(event))
   * [updateEditControl](https://github.com/Voyteck/veditable/wiki/Event:-updateEditControl(event))
+  * showEditControl
+  * hideEditControl
+  * showViewControl
+  * hideViewControl
   * getValue()
