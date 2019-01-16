@@ -1,4 +1,5 @@
 Triggered by: **VEditable Object**
+
 Event is triggered once ajax call is performed. Normally rather used to be triggered, however can be reprogrammed as needed
 
 _Parameters:_
