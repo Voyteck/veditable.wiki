@@ -12,6 +12,7 @@
   * [fields](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
   * [View tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
   * [View class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
+  * [OK Button Id](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-OK-Button-Id)
 * Events and functions
   * performAjaxCall(event)
   * updateViewControl(event)
