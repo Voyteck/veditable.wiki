@@ -8,17 +8,20 @@ Welcome to the VEditable wiki!
   * Checkbox Plugin
   * Checkgroup Plugin
 * [Options and Configuration - General Information](https://github.com/Voyteck0/veditable/wiki/Options-and-Configuration)
-  * [Configuration Option: AJAX URL](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-URL)
-  * [Configuration Option: AJAX Method](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-Method)
-  * [Configuration Option: $.ajax configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-.ajax()-configuration)
-  * Configuration Option: Edit Type (plugin to be used)
-  * [Configuration Option: fields configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
-  * [Configuration Option: View Panel encapsulation tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
-  * [Configuration Option: View Panel class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
-  * [Configuration Option: OK Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-OK-Button-Selector)
-  * [Configuration Option: Cancel Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-Cancel-Button-Selector)
-  * Configuration Option: Edit Button Selector
-  * Configuration Option: Edit Only Element
+  * Initialization-only configuration settings
+    * [Configuration Option: fields configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
+    * Configuration Option: Edit Type (plugin to be used)
+    * [Configuration Option: View Panel encapsulation tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
+    * [Configuration Option: View Panel class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
+    * [Configuration Option: OK Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-OK-Button-Selector)
+    * [Configuration Option: Cancel Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-Cancel-Button-Selector)
+    * Configuration Option: Edit Button Selector
+    * Configuration Option: Edit Only Element
+  * Initialization and runtime configuration settings
+    * [Configuration Option: AJAX URL](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-URL)
+    * [Configuration Option: AJAX Method](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-Method)
+    * [Configuration Option: $.ajax configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-.ajax()-configuration)
+
 * Events and functions
   * [Event: performAjaxCall(event)](https://github.com/Voyteck/veditable/wiki/Event:-performAjaxCall(event))
   * [Event: updateViewControl(event)](https://github.com/Voyteck/veditable/wiki/Event:-updateViewControl(event))
@@ -28,5 +31,8 @@ Welcome to the VEditable wiki!
   * Event: showViewControl(event)
   * Event: hideViewControl(event)
   * Event: initComplete(event)
+* Plugin development
+  * Function: addPlugin(pluginName, pluginSettings, viewControlCallback)
   * Function: getValue()
+
 
