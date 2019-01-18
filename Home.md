@@ -10,6 +10,7 @@ Welcome to the VEditable wiki!
 * [Options and Configuration - General Information](https://github.com/Voyteck0/veditable/wiki/Options-and-Configuration)
   * Initialization-only configuration settings
     * [Configuration Option: fields configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-fields-configuration)
+    * [Configuration Option: $.ajax configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-.ajax()-configuration)
     * Configuration Option: Edit Type (plugin to be used)
     * [Configuration Option: View Panel encapsulation tag](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-ecnapsulation-tag)
     * [Configuration Option: View Panel class](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-View-Panel-class)
@@ -20,7 +21,7 @@ Welcome to the VEditable wiki!
   * Initialization and runtime configuration settings
     * [Configuration Option: AJAX URL](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-URL)
     * [Configuration Option: AJAX Method](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-AJAX-Method)
-    * [Configuration Option: $.ajax configuration](https://github.com/Voyteck0/veditable/wiki/Configuration-Option:-.ajax()-configuration)
+
 
 * Events and functions
   * [Event: performAjaxCall(event)](https://github.com/Voyteck/veditable/wiki/Event:-performAjaxCall(event))
