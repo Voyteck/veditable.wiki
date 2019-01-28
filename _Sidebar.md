@@ -15,9 +15,11 @@
   * [OK Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-OK-Button-Selector)
   * [Cancel Button Selector](https://github.com/Voyteck/veditable/wiki/Configuration-Option:-Cancel-Button-Selector)
 * Events and functions
-  * [performAjaxCall](https://github.com/Voyteck/veditable/wiki/Event:-performAjaxCall(event))
+  * [ajaxCall](https://github.com/Voyteck/veditable/wiki/Event:-ajaxCall(event))
   * [updateViewControl](https://github.com/Voyteck/veditable/wiki/Event:-updateViewControl(event))
   * [updateEditControl](https://github.com/Voyteck/veditable/wiki/Event:-updateEditControl(event))
+  * turnEditMode
+  * turnViewMode
   * showEditControl
   * hideEditControl
   * showViewControl
