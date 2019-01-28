@@ -24,9 +24,11 @@ Welcome to the VEditable wiki!
 
 
 * Events and functions
-  * [Event: performAjaxCall(event)](https://github.com/Voyteck/veditable/wiki/Event:-performAjaxCall(event))
+  * [Event: ajaxCall(event)](https://github.com/Voyteck/veditable/wiki/Event:-ajaxCall(event))
   * [Event: updateViewControl(event)](https://github.com/Voyteck/veditable/wiki/Event:-updateViewControl(event))
   * [Event: updateEditControl(event)](https://github.com/Voyteck/veditable/wiki/Event:-updateEditControl(event))
+  * Event: turnEditMode(event)
+  * Event: turnViewMode(event)
   * Event: showEditControl(event)
   * Event: hideEditControl(event)
   * Event: showViewControl(event)
